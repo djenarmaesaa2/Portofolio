@@ -1,0 +1,227 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Portofolio | Djenar</title>
+  <style>
+    body {
+      margin: 0;
+      font-family: Arial, sans-serif;
+      scroll-behavior: smooth;
+    }
+
+    /* Navbar */
+    nav {
+      background-color: #2e7d32; /* Warna hijau gelap */
+      position: sticky;
+      top: 0;
+      z-index: 1000;
+    }
+
+    nav ul {
+      list-style: none;
+      margin: 0;
+      padding: 10px 0;
+      display: flex;
+      justify-content: center;
+    }
+
+    nav ul li {
+      margin: 0 20px;
+    }
+
+    nav ul li a {
+      color: white;
+      text-decoration: none;
+      font-weight: bold;
+      padding: 10px;
+    }
+
+    nav ul li a:hover {
+      background-color: #388e3c; /* Hijau sedikit lebih terang */
+      border-radius: 5px;
+    }
+
+    section {
+      padding: 60px 20px;
+    }
+
+    /* Home */
+    #home {
+      background-color: #e8f5e9;
+      text-align: center;
+    }
+
+    #home h1 {
+      margin-bottom: 10px;
+    }
+
+    /* About */
+    #about {
+      background-color: #c8e6c9;
+      text-align: center;
+    }
+
+    /* Gallery */
+    #gallery {
+      background-color: #a5d6a7;
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: space-around;
+    }
+
+    .gallery-item {
+      width: 30%;
+      margin-bottom: 20px;
+      background-color: white;
+      border-radius: 8px;
+      padding: 10px;
+      box-shadow: 0 0 10px rgba(0,0,0,0.1);
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+    }
+
+    .gallery-item img {
+      width: 100%;
+      height: auto;
+      border-radius: 8px;
+    }
+
+    .gallery-item p {
+      margin-top: 10px;
+      text-align: center;
+    }
+
+    /* Contact */
+    #contact {
+      background-color: #81c784;
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: space-around;
+    }
+
+    .contact-map, .contact-form {
+      width: 45%;
+      min-width: 300px;
+    }
+
+    .contact-form form {
+      display: flex;
+      flex-direction: column;
+    }
+
+    .contact-form input,
+    .contact-form textarea {
+      padding: 10px;
+      margin: 10px 0;
+      border-radius: 5px;
+      border: 1px solid #ccc;
+    }
+
+    .contact-form button {
+      padding: 10px;
+      background-color: #2e7d32;
+      color: white;
+      border: none;
+      cursor: pointer;
+    }
+
+    .contact-form button:hover {
+      background-color: #388e3c;
+    }
+
+    /* Footer */
+    footer {
+      background-color: #2e7d32;
+      color: white;
+      text-align: center;
+      padding: 15px;
+    }
+
+    @media (max-width: 768px) {
+      #contact {
+        flex-direction: column;
+        align-items: center;
+      }
+
+      .contact-map, .contact-form {
+        width: 90%;
+      }
+
+      .gallery-item {
+        width: 90%;
+      }
+    }
+  </style>
+</head>
+<body>
+
+  <!-- Navbar -->
+  <nav>
+    <ul>
+      <li><a href="#home">Home</a></li>
+      <li><a href="#about">About</a></li>
+      <li><a href="#gallery">Gallery</a></li>
+      <li><a href="#contact">Contact</a></li>
+    </ul>
+  </nav>
+
+  <!-- Home -->
+  <section id="home">
+    <strong><h1>Djenar Maesa Ayu</h1></strong>
+    <p>I'm Ceo </p>
+  </section>
+
+  <!-- About -->
+  <section id="about">
+    <h2>Tentang Saya</h2>
+    <p>
+      Saya adalah seorang Mahasiswa yang sedang menempuh pendidikan di jurusan Sistem Informasi. Saya memiliki minat besar terhadap dunia teknologi, khususnya dalam pengembangan perangkat lunak dan desain antarmuka pengguna (UI/UX).
+      Saya senang mempelajari hal-hal baru, terbuka terhadap tantangan, dan selalu berusaha untuk berkembang di bidang teknologi informasi.
+      Saya percaya bahwa teknologi dapat menjadi solusi dari berbagai permasalahan, dan saya ingin menjadi bagian dari solusi tersebut.
+    </p>
+  </section>
+
+  <!-- Gallery -->
+  <section id="gallery">
+    <div class="gallery-item">
+      <img src="https://placehold.co/200x150" alt="Gambar 1">
+      <p>Proyek Website E-Commerce sederhana menggunakan HTML, CSS, dan JavaScript.</p>
+    </div>
+    <div class="gallery-item">
+      <img src="https://placehold.co/200x150" alt="Gambar 2">
+      <p>Aplikasi mobile untuk pengelolaan tugas kuliah berbasis Android Studio.</p>
+    </div>
+    <div class="gallery-item">
+      <img src="https://placehold.co/200x150" alt="Gambar 3">
+      <p>Desain UI aplikasi kasir menggunakan Figma dengan konsep minimalis.</p>
+    </div>
+  </section>
+
+  <!-- Contact -->
+  <section id="contact">
+    <div class="contact-map">
+      <iframe 
+        src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d1983.7694557498178!2d106.82715331600523!3d-6.175387862255111!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x2e69f3eeced01e6d%3A0xf11a99a61a62b3f4!2sMonumen%20Nasional!5e0!3m2!1sid!2sid!4v1614316494201!5m2!1sid!2sid" 
+        width="100%" height="300" style="border:0;" allowfullscreen="" loading="lazy">
+      </iframe>
+    </div>
+    <div class="contact-form">
+      <form action="#" method="POST">
+        <input type="text" name="name" placeholder="Nama Anda" required />
+        <input type="email" name="email" placeholder="Email Anda" required />
+        <textarea name="message" rows="5" placeholder="Pesan Anda" required></textarea>
+        <button type="submit">Kirim Pesan</button>
+      </form>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer>
+    &copy; 2025 Nama Anda. Hak cipta dilindungi undang-undang.
+  </footer>
+
+</body>
+</html>
